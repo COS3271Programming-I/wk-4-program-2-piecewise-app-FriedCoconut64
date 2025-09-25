@@ -1,0 +1,33 @@
+package myMain;
+
+import java.util.Scanner;
+
+public class MainClass {
+
+    static Scanner userinput = new Scanner(System.in);
+
+    public static void main(String[] args)
+
+    {
+
+                double X;
+                double Result;
+    			
+                System.out.print("Enter a value for x: ");
+                X = userinput.nextDouble();
+                
+                if (X < 0) {
+                	Result = (3*X+7);
+                }else if (X >= 0 && X <= 10) {
+                		Result = (X*X+8);
+                }else if (X > 10) {
+                			Result = (X*X*X-6*X*X);
+                }else {
+                	Result = 0;
+                }
+                
+                System.out.print("The answer is " + Result);
+           
+    }
+    
+}
